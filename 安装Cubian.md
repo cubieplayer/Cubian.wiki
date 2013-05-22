@@ -1,0 +1,58 @@
+在这篇教程里你将学到如何安装Cubian到你的Cubieboard里，包括Micro-SD卡安装与NAND安装。
+
+### 下载
+
+***
+
+现在你可以从[Github.io](http://cubieplayer.github.io/cubian/dist/)下载Cubian，目前最新的版本是 **r1**。
+
+### 安装到Micro-SD卡
+
+***
+
+* Linux系统
+  1. **解压缩** 镜像
+```bash
+bzip2 -d PATH_TO_CUBIAN.bz2
+```
+  1. 写入镜像到SD卡
+```bash
+dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
+```
+* Windows用户
+  1. 下载 **镜像写入工具**.  
+[Link1](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [Link2](http://cubieplayer.github.io/cubian/tools/)
+  1. **解压缩** 镜像  
+请使用 [7-zip](http://www.7-zip.org/) 解压缩镜像文件
+  1. **重命名** 镜像文件 
+**镜像写入工具**目前只识别后缀名为 **raw** 的文件, 所以我们要重命名镜像文件
+```dos
+rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
+```
+  1. 写入镜像到SD卡  
+![镜像写入工具截图](http://cubieplayer.github.io/static_files/images/imagewriter.jpg)
+
+### 安装到NAND
+
+***
+
+安装Cubian到NAND是一件相当简单的事情。
+* 首先，你需要按照上面的教程安装系统到SD卡中，然后重启并登录到你的Cubieboard。默认的用户名和密码均为 **cubie**。
+* 一旦登录成功，执行下面的命令即可  
+```
+sudo ~/nandinstall/install.sh
+```
+
+### 屏幕截图
+
+***
+
+* Cubian运行在SD卡上的屏幕截图
+
+![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/sd-df.jpg)
+![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/sd-free.jpg)
+
+* Cubian运行在NAND上的屏幕截图
+
+![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/nand-df.jpg)
+![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/nand-free.jpg)
