@@ -1,7 +1,7 @@
 ***
 ### Getting Started
 1. [Install Cubian](https://github.com/cubieplayer/cubian/wiki/Install-Cubian)
-1. [Use Cubian](https://github.com/cubieplayer/cubian/wiki/Use-Cubian)
+1. [Get started Cubian](https://github.com/cubieplayer/Cubian/wiki/Get-started-Cubian)
 
 ***
 ### 入门教程
