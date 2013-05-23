@@ -11,7 +11,7 @@ Cubian使用板载的LED（蓝色和绿色的）做为指示器。
 
 ***
 
-这是Cubian中很有意思的部分. [摩斯码](http://en.wikipedia.org/wiki/Morse_code)是一种很老的通讯技术.它如此简单，以至于到现在依然很有用。 考虑以下场景：
+这是Cubian中很有意思的部分. [摩斯码](http://en.wikipedia.org/wiki/Morse_code)是一种很老的通讯技术.它是如此简单，以至于到现在依然很有用。 考虑以下场景：
 
 1. 你有一台DVI,VGA双接口的输入的显示器，但是不支持HDMI
 1. 你忘了买USB转TTL线
