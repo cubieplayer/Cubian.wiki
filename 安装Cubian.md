@@ -25,7 +25,7 @@ dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
   1. **解压缩** 镜像  
 请使用 [7-zip](http://www.7-zip.org/) 解压缩镜像文件
   1. **重命名** 镜像文件 
-**镜像写入工具**目前只识别后缀名为 **raw** 的文件, 所以我们要重命名镜像文件
+**镜像写入工具**目前只识别后缀名为 **raw** 的文件, 所以我们要重命名镜像文件。按住`Windows`+`R`运行`cmd.exe`，执行DOS命令
 ```dos
 rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 ```
