@@ -124,7 +124,7 @@ cubie@Cubian:~# ifup wlan0
 auto wlan0
 ```
     1. WEP  
-**警告**: WEP加密已经证明是不安全的，可以再数分钟之内被互联网上的免费工具攻破。如果你的网络非常敏感，请不要使用这种加密方式。  
+**警告**: WEP加密已经证明是不安全的，可以在数分钟之内被互联网上的免费工具攻破。如果你的网络非常敏感，请不要使用这种加密方式。  
 修改网络配置文件  
 ```text
 cubie@Cubian:~# sudo cat>>/etc/network/interfaces<<EOF
