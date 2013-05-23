@@ -30,7 +30,7 @@ dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
 rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 ```
   1. 写入镜像到SD卡  
-![镜像写入工具截图](http://cubieplayer.github.io/static_files/images/imagewriter.jpg)
+![镜像写入工具截图](https://raw.github.com/cubieplayer/static_files/gh-pages/images/imagewriter.jpg)
 
 ### 安装到NAND
 
@@ -49,10 +49,10 @@ sudo ~/nandinstall/install.sh
 
 * Cubian运行在SD卡上的屏幕截图
 
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/sd-df.jpg)
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/sd-free.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/sd-df.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/sd-free.jpg)
 
 * Cubian运行在NAND上的屏幕截图
 
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/nand-df.jpg)
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/nand-free.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-df.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-free.jpg)
