@@ -96,7 +96,7 @@ Explanations:
 `allow-hotplug eth0` and `iface eth0 inet dhcp` means when the Linux kernel detects the physical interface eth0, the allow-hotplug stanza causes ifup to bring up the interface and the iface stanza causes ifup to use DHCP to configure the interface.    
 **Note**:This configuration will bring up your RJ45 network interface on startup, and try to config it through dhcp service. **If you don't plugin network cable, it will block the startup for 1 minute waiting for DHCP timeout then continue to boot up**.  
 If you absolutely don't need the wired network,plase disable this feature by comment or delete `auto eth0` at `/etc/network/interfaces`, It will save a lot of time for you on system start up.
-To comment it, just add a `#` before the line `auto eth0`，It will looks like `#auto eth0`
+To comment it, just add a `#` before the line `auto eth0`，It will looks like `#auto eth0`  
 You can still bring up and config the wired interface manually, just do  
 ```bash
 cubie@Cubian:~# ifup eth0
