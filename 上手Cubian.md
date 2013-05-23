@@ -83,7 +83,7 @@ passwd: password updated successfully
 如果你想了解关于网络配置的更多信息，请参阅官方[Debian手册](http://www.debian.org/doc/manuals/debian-reference/ch05.en.html)
 
 1. 有线网络  
-系统内置了一个默认的有线网络配置文件。
+系统已经内置了一个有线网络配置文件。  
 ```text
 cubie@Cubian:~$ sudo cat /etc/network/interfaces 
 auto eth0
@@ -93,8 +93,14 @@ iface eth0 inet dhcp
 解释:  
 `auto eth0` 表示在启动时自动配置网卡接口 **eth0**    
 `allow-hotplug eth0` and `iface eth0 inet dhcp` 表示当Linux内核检测到物理网卡接口 **eth0**, allow-hotplug 语句指示 ifup 激活此接口，iface 语句指示ifup使用DHCP配置此接口.  
-如果你希望使用静态IP，下面是一个样例。
+**请注意**:这个（默认的）配置文件会在系统启动的时候激活你的RJ45网卡接口并尝试通过DHCP服务配置它。**如果你并没有插入网线，这将会阻塞系统启动一分钟，等待DHCP超时事件发生后系统才会继续启动**。 
+如果你十分确定不需要有线网络，请通过删除或注释`/etc/network/interfaces`中的`auto eth0`禁止这个特性,这将会大大减少系统启动时间。要注释它，只需要在`auto eth0` 前面加上`#`即可`#auto eth0`   
+你仍然可以通过以下指令手工激活并配置有线网络  
+```bash
+cubie@Cubian:~# ifup eth0
 ```
+如果你希望使用静态IP，下面是一个样例。  
+```text
 allow-hotplug eth0
 iface eth0 inet static
     address 192.168.11.100
