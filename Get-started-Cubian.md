@@ -81,9 +81,9 @@ passwd: password updated successfully
 
 ***
 First of all, Do not use low level configuration tools such as ifconfig and ip commands to configure an interface in up state.   
-For more details about network configuration, take a look at the official [Debian reference manual](http://www.debian.org/doc/manuals/debian-reference/ch05.en.html)
+For more details about network configuration, take a look at the official [Debian reference manual](http://www.debian.org/doc/manuals/debian-reference/ch05.en.html)  
 
-1. Wired
+1. Wired  
 There is already a default configuration for you.  
 ```text
 cubie@Cubian:~$ sudo cat /etc/network/interfaces 
@@ -92,23 +92,17 @@ allow-hotplug eth0
 iface eth0 inet dhcp
 ```
 Explanations:  
-`auto eth0` means auto config interface **eth0** on start up
-`allow-hotplug eth0` and `iface eth0 inet dhcp` means when the Linux kernel detects the physical interface eth0, the allow-hotplug stanza causes ifup to bring up the interface and the iface stanza causes ifup to use DHCP to configure the interface.  
-**Note**:This configuration will bring up your RJ45 network interface on startup, and try to config it through dhcp service. If you don't plugin network cable, it will block the startup for 1 minute waiting for DHCP timeout then continue to boot up.  
-If you absolutely don't need the wired network,plase disable this feature by comment or delete the following line at `/etc/network/interfaces`, It will save a lot of time for you on system start up.
-```
-auto eth0
-```
-to comment, add a `#` before the line
-```
-#auto eth0
-``` 
-anyway, you can still bring up and config the wired interface manually, just do
-```
+`auto eth0` means auto config interface **eth0** on start up  
+`allow-hotplug eth0` and `iface eth0 inet dhcp` means when the Linux kernel detects the physical interface eth0, the allow-hotplug stanza causes ifup to bring up the interface and the iface stanza causes ifup to use DHCP to configure the interface.    
+**Note**:This configuration will bring up your RJ45 network interface on startup, and try to config it through dhcp service. **If you don't plugin network cable, it will block the startup for 1 minute waiting for DHCP timeout then continue to boot up**.  
+If you absolutely don't need the wired network,plase disable this feature by comment or delete `auto eth0` at `/etc/network/interfaces`, It will save a lot of time for you on system start up.
+To comment it, just add a `#` before the line `#auto eth0`   
+You can still bring up and config the wired interface manually, just do  
+```bash
 cubie@Cubian:~# ifup eth0
 ```
-If you want to use static IP configuration, Below is a sample
-```
+If you want to use static IP configuration, Below is a sample  
+```text
 allow-hotplug eth0
 iface eth0 inet static
     address 192.168.11.100
@@ -118,8 +112,8 @@ iface eth0 inet static
     dns-nameservers 192.168.11.1
 ```
 It should be familiar with you.  
-
-1. Wireless
+ 
+1. Wireless  
     1. Open (No Password)  
 Modify the network configuration file  
 ```textWireless
