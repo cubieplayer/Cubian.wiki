@@ -84,7 +84,7 @@ First of all, Do not use low level configuration tools such as ifconfig and ip c
 For more details about network configuration, take a look at the official [Debian reference manual](http://www.debian.org/doc/manuals/debian-reference/ch05.en.html)
 
 1. Wired
-There is already a default configuration for you.
+There is already a default configuration for you. This configuration will bring up your RJ45 network interface on startup, and try to config it through dhcp service. If you don't plugin network cable, it will block the startup wait for 1 minute for timeout event then continue to boot up.
 ```text
 cubie@Cubian:~$ sudo cat /etc/network/interfaces 
 auto eth0
@@ -92,7 +92,7 @@ allow-hotplug eth0
 iface eth0 inet dhcp
 ```
 Explanations:  
-`auto eth0` means auto config interface **eth0** on start up  
+`auto eth0` means auto config interface **eth0** on start up
 `allow-hotplug eth0` and `iface eth0 inet dhcp` means when the Linux kernel detects the physical interface eth0, the allow-hotplug stanza causes ifup to bring up the interface and the iface stanza causes ifup to use DHCP to configure the interface.  
 If you want to use static IP configuration, Below is a sample
 ```
