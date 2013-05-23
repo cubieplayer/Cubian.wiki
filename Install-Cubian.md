@@ -25,7 +25,7 @@ dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
   1. **Unzip** the img  
 Please use [7-zip](http://www.7-zip.org/) to unzip the IMG file
   1. **Rename** the img  
-Our **Image writer** only recognize file with a **raw** extension, so rename the image file
+Our **Image writer** only recognize file with a **raw** extension, so rename the image file.Press `windows` and `R`,run `cmd.exe` and then execute the DOS command
 ```
 rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 ```
