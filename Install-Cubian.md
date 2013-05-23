@@ -4,7 +4,7 @@ In this tutorial you will learn how to install Cubian to your Cubieboard on both
 
 ***
 
-Currently you can download Cubian at [Github.io](http://cubieplayer.github.io/cubian/dist/). So far, the newest version is **r1**.
+Currently you can download Cubian at [Github.io](http://cubieplayer.github.io/Cubian/dist/). So far, the newest version is **r1**.
 
 ### Install to Micro-SD card
 
@@ -21,7 +21,7 @@ dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
 ```
 * Windows users
   1. Download **Image writer**.  
-[Link1](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [Link2](http://cubieplayer.github.io/cubian/tools/)
+[Link1](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [Link2](http://cubieplayer.github.io/Cubian/tools/)
   1. **Unzip** the img  
 Please use [7-zip](http://www.7-zip.org/) to unzip the IMG file
   1. **Rename** the img  
