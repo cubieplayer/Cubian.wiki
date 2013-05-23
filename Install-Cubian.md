@@ -30,7 +30,7 @@ Our **Image writer** only recognize file with a **raw** extension, so rename the
 rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 ```
   1. Write the Img to your device  
-![Image Writer Screenshot](http://cubieplayer.github.io/static_files/images/imagewriter.jpg)
+![Image Writer Screenshot](https://raw.github.com/cubieplayer/static_files/gh-pages/images/imagewriter.jpg)
 
 ### Install to NAND
 
@@ -49,10 +49,10 @@ sudo ~/nandinstall/install.sh
 
 * Screenshots of Cubian running on Mirco-SD card
 
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/sd-df.jpg)
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/sd-free.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/sd-df.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/sd-free.jpg)
 
 * Screenshots of Cubian running on NAND
 
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/nand-df.jpg)
-![Cubian Mirco-SD](http://cubieplayer.github.io/static_files/images/nand-free.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-df.jpg)
+![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-free.jpg)
