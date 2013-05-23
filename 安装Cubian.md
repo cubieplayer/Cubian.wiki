@@ -21,7 +21,7 @@ dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
 ```
 * Windows用户
   1. 下载 **镜像写入工具**.  
-[Link1](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [Link2](http://cubieplayer.github.io/cubian/tools/)
+[下载链接一](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [下载链接二](http://cubieplayer.github.io/cubian/tools/)
   1. **解压缩** 镜像  
 请使用 [7-zip](http://www.7-zip.org/) 解压缩镜像文件
   1. **重命名** 镜像文件 
