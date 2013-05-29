@@ -171,3 +171,14 @@ cubie@Cubian:~# ifup wlan0
 ```
 auto wlan0
 ```
+
+
+### 配置时间日期
+
+***
+时间与日期会在每次系统启动并连接上因特网时通过`ntp`服务自动配置。  
+你可以手工从因特网[ntp](http://www.pool.ntp.org/en/)服务器同步时间。
+```text
+cubie@Cubian:~$ sudo ntpdate-debian
+29 May 19:52:44 ntpdate[6746]: adjust time server 212.26.18.41 offset 0.008102 sec
+```
