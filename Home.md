@@ -14,4 +14,4 @@
 
 ### 源代码
 1. [Linux内核](https://github.com/mmplayer/linux-sunxi)
-1. [从零开始创建Cubian脚本](https://github.com/michalliu/CubieDebian)
+1. [从零开始创建Cubian的脚本](https://github.com/michalliu/CubieDebian)
