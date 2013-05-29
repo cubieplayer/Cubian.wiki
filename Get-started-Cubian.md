@@ -173,3 +173,13 @@ If you want to connect network on system start up, just add
 ```
 auto wlan0
 ```
+
+### Config DateTime
+
+***
+The datetime will be configured automatically through `ntpdate` service on each time the system starting up and connected to internet.   
+You can sync the datetime from internet [ntp server](http://www.pool.ntp.org/en/) manually.
+```
+cubie@Cubian:~$ sudo ntpdate-debian
+29 May 19:52:44 ntpdate[6746]: adjust time server 212.26.18.41 offset 0.008102 sec
+```
