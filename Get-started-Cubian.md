@@ -86,7 +86,7 @@ For more details about network configuration, take a look at the official [Debia
 1. Wired  
 There is already a default configuration for you.  
 ```text
-cubie@Cubian:~$ sudo cat /etc/network/interfaces 
+cubie@Cubian:~# sudo cat /etc/network/interfaces 
 auto eth0
 allow-hotplug eth0
 iface eth0 inet dhcp
@@ -180,6 +180,6 @@ auto wlan0
 The datetime will be configured automatically through `ntp` service on each time the system starting up and connected to internet.   
 You can sync the datetime from internet [ntp server](http://www.pool.ntp.org/en/) manually.
 ```
-cubie@Cubian:~$ sudo ntpdate-debian
+cubie@Cubian:~# sudo ntpdate-debian
 29 May 19:52:44 ntpdate[6746]: adjust time server 212.26.18.41 offset 0.008102 sec
 ```
