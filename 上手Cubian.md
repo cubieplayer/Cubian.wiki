@@ -85,7 +85,7 @@ passwd: password updated successfully
 1. 有线网络  
 系统已经内置了一个有线网络配置文件。  
 ```text
-cubie@Cubian:~$ sudo cat /etc/network/interfaces 
+cubie@Cubian:~# sudo cat /etc/network/interfaces 
 auto eth0
 allow-hotplug eth0
 iface eth0 inet dhcp
@@ -179,6 +179,6 @@ auto wlan0
 时间与日期会在每次系统启动并连接上因特网时通过`ntp`服务自动配置。  
 你可以手工从因特网[ntp](http://www.pool.ntp.org/en/)服务器同步时间。
 ```text
-cubie@Cubian:~$ sudo ntpdate-debian
+cubie@Cubian:~# sudo ntpdate-debian
 29 May 19:52:44 ntpdate[6746]: adjust time server 212.26.18.41 offset 0.008102 sec
 ```
