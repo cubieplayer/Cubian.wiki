@@ -4,7 +4,7 @@
 
 ***
 
-现在你可以从[Github.io](http://cubieplayer.github.io/Cubian/dist/)下载Cubian，目前最新的版本是 **r1**。
+现在你可以从[Github.io](http://cubieplayer.github.io/Cubian/dist/)下载Cubian。
 
 ### 安装到Micro-SD卡
 
