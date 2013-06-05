@@ -17,7 +17,7 @@ bzip2 -d PATH_TO_CUBIAN.bz2
 ```
   1. 写入镜像到SD卡
 ```bash
-dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
+dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M && sync
 ```
 * Windows用户
   1. 下载 **镜像写入工具**.  
