@@ -4,7 +4,7 @@ In this tutorial you will learn how to install Cubian to your Cubieboard on both
 
 ***
 
-Currently you can download Cubian at [Github.io](http://cubieplayer.github.io/Cubian/dist/). So far, the newest version is **r1**.
+Currently you can download Cubian at [Github.io](http://cubieplayer.github.io/Cubian/dist/).
 
 ### Install to Micro-SD card
 
@@ -17,7 +17,7 @@ bzip2 -d PATH_TO_CUBIAN.bz2
 ```
   1. Write to your device
 ```bash
-dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M
+dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M && sync
 ```
 * Windows users
   1. Download **Image writer**.  
