@@ -56,7 +56,7 @@ Part of [International Morse Code Table](http://freenet.msp.mn.us/people/calguir
 
 ***
 
-The SSH Server port has changed to 36000 (default 22) to prevent somebody using the scanner scan and hack your system. For the same security reason, **root** user is **NOT** allowed to login via SSH. But you can use `su` command to change to **root** after you logged in as a normal user via SSH.
+The SSH Server port has changed to 36000 (default 22) to prevent somebody using the scanner scan and hack your system. For the same security reason, **root** user is **NOT** allowed to login via SSH. But you can use `su -i` command to change to **root** after you logged in as a normal user via SSH.
 
 The default username is **cubie**, password is the same as username, once your logged in, you can do anything with `sudo`, and don't need to type the password again.
 
