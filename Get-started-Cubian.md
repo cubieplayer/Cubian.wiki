@@ -2,7 +2,7 @@
 
 ***
 
-Cubian uses the two onboard LED (Blue and Green) to as the indicator of some events.  
+Cubian uses the two onboard LED (Blue and Green) as the indicator of some events.  
 * The green LED indicate system status. If this LED blinking every 1 second, it means the system is **starting up** or **shutting down** normally, after the system has started up or has shut down, this LED will turn **OFF**.
 
 * The blue LED indicate the network status. if this LED starts to blink every 1 second, it means the system did **NOT** connected to a network, after the system has connected to network successfully, this LED will turn **OFF**.
