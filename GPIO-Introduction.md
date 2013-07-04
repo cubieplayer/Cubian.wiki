@@ -9,14 +9,14 @@ There are 67 GPIO pins available on cubieboard. To enable them, you needs to [mo
 To use GPIO,the first thing you need to know is where to find those pins. I made a map for you. You will find a PIN number in the map which we use to activate the GPIO.  
 [![GPIO Pins Map](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_defination_small.jpg)](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_defination_large.jpg "click to enlarge")  
 Let's say we want to activate the GPIO named PG9. From the map we know it's PIN number is 17.  
-* First, we need to activate the GPIO  
+* First, we need to activate the pin  
 ```text
 cubie@Cubian:~$ echo 17 > /sys/class/gpio/export
 cubie@Cubian:~$ ls /sys/class/gpio/
 export  gpio17_pg9  gpiochip1  unexport
 ```
-This indicates we activates the GPIO PIN PG9 successfully.  
-* Then configure the working model.A GPIO pin can works in **input model** or **outpt model**.Now we want **PG9** working at output model.  
+This indicates we activates the GPIO pin PG9 successfully.  
+* Then, we need to configure the working model.A GPIO pin can works in **input model** or **outpt model**.Now we want **PG9** working at output model.  
 ```text
 cubie@Cubian:~$ echo out > /sys/class/gpio/gpio17_pg9/direction
 ```
