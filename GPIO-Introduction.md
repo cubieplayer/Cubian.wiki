@@ -6,7 +6,7 @@ There are 67 GPIO pins available on cubieboard. To enable them, you needs to [mo
 ### Basic usage
 
 ***
-To use GPIO,the first thing you need to know is where to find those pins. I made a map for you. You will find a PIN number in the map which we use to activate the GPIO.  
+To use GPIO,the first thing you need to know is where to find those pins. I made a map for you. You will find a PIN number in the map which we'll use to activate the GPIO.  
 [![GPIO Pins Map](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_defination_small.jpg)](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_defination_large.jpg "click to enlarge")  
 Let's say we want to activate the GPIO named PG9. From the map we know it's PIN number is 17.  
 * First, we need to activate the pin  
