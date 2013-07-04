@@ -25,4 +25,6 @@ Now, you should be able to get the value.
 cubie@Cubian:~$ cat /sys/class/gpio/gpio17_pg9/value 
 0
 ```
-It told you the pin is in **LOW** status.
+It told you the pin is in **LOW** status.  
+![GPIO PG9 Low status](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_pg9_low.gif)  
+* Now, you can change the PIN to **LOW** or **HIGH** easily.
