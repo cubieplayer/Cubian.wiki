@@ -16,15 +16,27 @@ cubie@Cubian:~$ ls /sys/class/gpio/
 export  gpio17_pg9  gpiochip1  unexport
 ```
 This indicates we activates the GPIO PIN PG9 successfully.  
-* Then, define the working model. You may change the model to `in` later.  
+* Then configure the working model.A GPIO pin can works in **input model** or **outpt model**.Now we want **PG9** working at output model.  
 ```text
 cubie@Cubian:~$ echo out > /sys/class/gpio/gpio17_pg9/direction
 ```
-Now, you should be able to get the value.  
+You should be able to get the value now.  
 ```text
 cubie@Cubian:~$ cat /sys/class/gpio/gpio17_pg9/value 
 0
 ```
-It told you the pin is in **LOW** status.  
+It told you the pin is in **LOW** status by default.  
 ![GPIO PG9 Low status](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_pg9_low.gif)  
-* Now, you can change the PIN to **LOW** or **HIGH** easily.
+* Now, you are able to control the pin to **LOW** or **HIGH** easily.To change to **HIGH**, just execute
+```text
+cubie@Cubian:~$ echo 1 > /sys/class/gpio/gpio17_pg9/value 
+```
+![GPIO PG9 Low status](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_pg9_high.gif)    
+To change the pin to input model, just execute
+```text
+echo in > /sys/class/gpio/gpio17_pg9/direction
+```
+
+### Further Reading
+1. [PWM](https://en.wikipedia.org/wiki/Pulse-width_modulation)
+2. [Inputs](http://www.thebox.myzen.co.uk/Tutorial/Inputs.html)
