@@ -16,7 +16,7 @@ cubie@Cubian:~$ ls /sys/class/gpio/
 export  gpio17_pg9  gpiochip1  unexport
 ```
 This indicates we activates the GPIO pin PG9 successfully.  
-* Then, we need to configure the working model.A GPIO pin can works in **input model** or **outpt model**.Now we want **PG9** working at output model.  
+* Then, we need to configure the working model.A GPIO pin can works either in **input model** or **outpt model**.Now we want **PG9** working at output model.  
 ```text
 cubie@Cubian:~$ echo out > /sys/class/gpio/gpio17_pg9/direction
 ```
