@@ -7,6 +7,6 @@ There are 67 GPIO pins available on cubieboard. To enable them, you needs to [mo
 
 ***
 To use GPIO,the first thing you need to know is where to find those pins. I made a map for you.
-
+![test](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-df.jpg)
 ### External links
 1. [GPIO sunxi](http://linux-sunxi.org/GPIO)  
