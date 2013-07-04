@@ -32,7 +32,7 @@ cubie@Cubian:~$ cat /sys/class/gpio/gpio17_pg9/value
 cubie@Cubian:~$ echo 1 > /sys/class/gpio/gpio17_pg9/value 
 ```
 ![GPIO PG9 Low status](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_pg9_high.gif)    
-另外，要使引脚工作再输入模式, 执行
+另外，要使引脚工作在输入模式, 执行
 ```text
 echo in > /sys/class/gpio/gpio17_pg9/direction
 ```
