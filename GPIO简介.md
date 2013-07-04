@@ -25,9 +25,9 @@ cubie@Cubian:~$ echo out > /sys/class/gpio/gpio17_pg9/direction
 cubie@Cubian:~$ cat /sys/class/gpio/gpio17_pg9/value 
 0
 ```
-这就是说引脚默认是在**LOW**的状态.  
+这就是说引脚默认是在 **LOW** 的状态.  
 ![GPIO PG9 Low status](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_pg9_low.gif)  
-* 现在，你可以轻易控制引脚是 **LOW**或者**HIGH**的状态了.要使引脚到**HIGH**，执行
+* 现在，你可以轻易控制引脚是 **LOW** 或者 **HIGH** 的状态了.要使引脚到 **HIGH** ，执行
 ```text
 cubie@Cubian:~$ echo 1 > /sys/class/gpio/gpio17_pg9/value 
 ```
