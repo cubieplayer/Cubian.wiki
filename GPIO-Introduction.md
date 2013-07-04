@@ -6,7 +6,7 @@ There are 67 GPIO pins available on cubieboard. To enable them, you needs to [mo
 ### Basic usage
 
 ***
-To use GPIO,the first thing you need to know is where to find the GPIO pins. I made a map for you.
+To use GPIO,the first thing you need to know is where to find those pins. I made a map for you.
 
 ### External links
 1. [GPIO sunxi](http://linux-sunxi.org/GPIO)  
