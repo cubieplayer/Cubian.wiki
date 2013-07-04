@@ -16,7 +16,7 @@ cubie@Cubian:~$ ls /sys/class/gpio/
 export  gpio17_pg9  gpiochip1  unexport
 ```
 这代表我们已经成功激活PG9这个GPIO引脚。   
-* 接下来，我们需要配置引脚.一个GPIO引脚可以工作在**输入模式**或**输出模式**下。现在，我们想让**PG9**工作再输出模式.  
+* 接下来，我们需要配置引脚.一个GPIO引脚可以工作在 **输入模式** 或 **输出模式** 下。现在，我们想让 **PG9** 工作在输出模式.  
 ```text
 cubie@Cubian:~$ echo out > /sys/class/gpio/gpio17_pg9/direction
 ```
