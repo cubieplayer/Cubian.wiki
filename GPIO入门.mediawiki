@@ -1,7 +1,7 @@
 [GPIO](https://www.kernel.org/doc/Documentation/gpio.txt)的意思是"通用输入输出接口"。
 > GPIO是在集成电路上的一个可在运行时被用户编程控制的引脚。
 
-在Cubieboard上一共有67个GPIO引脚。 要启用它们，你需要编译支持GPIO的内核和相关驱动,并用sunxi-tools工具(源代码地址https://github.com/linux-sunxi/sunxi-tools/ 相关使用说明:http://linux-sunxi.org/Sunxi-tools)修改/boot/script.bin文件,script.bin是机器友好的二进制文件,我们可以用sunxi-tools的bin2fex命令将script.bin转换成文本文件编辑,完成后再用fex2bin转换回script.bin文件并重启系统即可,其中各种fex功能定义请参考http://linux-sunxi.org/Fex_Guide#FEX_Description 和 http://linux-sunxi.org/GPIO.建议定义的针脚名称和实际的2个引出针排u14,和u15的针脚定义一致,方便编程和外接设备。 幸运的是， 这些事情都在Cubian第三版中完成了。
+在Cubieboard上一共有67个GPIO引脚。 要启用它们，你需要编译支持GPIO的内核和相关驱动,并用sunxi-tools工具(源代码地址https://github.com/linux-sunxi/sunxi-tools/ 相关使用说明:http://linux-sunxi.org/Sunxi-tools)修改/boot/script.bin文件,script.bin是机器友好的二进制文件,我们可以用sunxi-tools的bin2fex命令将script.bin转换成文本文件编辑,完成后再用fex2bin转换回script.bin文件并重启系统即可,其中各种fex功能定义请参考http://linux-sunxi.org/Fex_Guide#FEX_Description 和 http://linux-sunxi.org/GPIO  建议定义的针脚名称和实际的2个引出针排u14,和u15的针脚定义一致,方便编程和外接设备。 幸运的是， 这些事情都在Cubian第三版中完成了。
 
 ### 入门
 
