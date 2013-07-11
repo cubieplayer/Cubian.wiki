@@ -5,3 +5,4 @@
 
 ### Source code
 1. [Kernel](https://github.com/mmplayer/linux-sunxi)
+1. [The script to create Cubian from scratch](https://github.com/michalliu/CubieDebian/)
