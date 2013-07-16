@@ -5,5 +5,6 @@
 
 ###Tutorials
 1. [Cubieboard/Cubian, Nginx, MySQL, PHP5 on Cubieboard](http://cubiebook.org/index.php?title=Cubieboard/Cubian,_Nginx,_MySQL,_PHP5_on_Cubieboard)
-2. [Video, Setting up Cubian](http://www.youtube.com/watch?v=JdnlRyy_wck&noredirect=1)
-3. [cubieboard 基础指南 by fy0](https://github.com/fy0/cubiebook/blob/master/chapter1/get_started.md)
+1. [Video, Preparing the SanDisk Card (Cubian)](http://www.youtube.com/watch?v=5iwkoOzxixM&list=PLzRTHShWI-038eIK14pSDqudJChqoqEej)
+1. [Video, Setting up Cubian](http://www.youtube.com/watch?v=JdnlRyy_wck&noredirect=1)
+1. [cubieboard 基础指南 by fy0](https://github.com/fy0/cubiebook/blob/master/chapter1/get_started.md)
