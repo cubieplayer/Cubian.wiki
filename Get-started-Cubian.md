@@ -101,7 +101,7 @@ You can still bring up and config the wired interface manually, just do
 ```bash
 cubie@Cubian:~# ifup eth0
 ```
-If you want to use static IP configuration, Below is a sample  
+If you want to use static IP configuration, There is a sample below
 ```text
 allow-hotplug eth0
 iface eth0 inet static
