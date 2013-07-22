@@ -1,12 +1,12 @@
 [GPIO](https://www.kernel.org/doc/Documentation/gpio.txt)的意思是"通用输入输出接口"。
 > GPIO是在集成电路上的一个可在运行时被用户编程控制的引脚。
 
-在Cubieboard上一共有67个GPIO引脚。 要启用它们，你需要编译支持GPIO的内核和相关驱动,并用sunxi-tools工具(源代码地址https://github.com/linux-sunxi/sunxi-tools/ 相关使用说明:http://linux-sunxi.org/Sunxi-tools)修改/boot/script.bin文件,script.bin是机器友好的二进制文件,我们可以用sunxi-tools的bin2fex命令将script.bin转换成文本文件编辑,完成后再用fex2bin转换回script.bin文件并重启系统即可,其中各种fex功能定义请参考http://linux-sunxi.org/Fex_Guide#FEX_Description 和 http://linux-sunxi.org/GPIO  建议定义的针脚名称和实际的2个引出针排u14,和u15的针脚定义一致,方便编程和外接设备。 幸运的是， 这些事情都在Cubian第三版中完成了。
+在Cubieboard上一共有67个GPIO引脚。 要启用它们，你需要[修改fex文件](http://linux-sunxi.org/GPIO)， 并编译支持GPIO的内核和相关驱动, 然后正确的配置它们。 幸运的是， 这些事情都在Cubian第三版中完成了。
 
 ### 入门
 
 ***
-要使用GPIO，首先你需要知道引脚在那里。我已经做好了一副图。你将会在图上找到引脚代码，我们使用这个代码来激活相应的引脚。  建议修改针脚定义图和script.bin文件,使针脚名称和实际一致.
+要使用GPIO，首先你需要知道引脚在那里。我已经做好了一副图。你将会在图上找到引脚代码，我们使用这个代码来激活相应的引脚。 
 [![GPIO 引脚图](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_defination_small.jpg)](https://raw.github.com/cubieplayer/static_files/gh-pages/images/gpio_defination_large.jpg "点击放大")  
 现在我们想激活PG9这个GPIO引脚。 从图中我们知道引脚代码是17。  
 * 首先，我们需要激活引脚  
