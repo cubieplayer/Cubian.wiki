@@ -17,7 +17,7 @@ bzip2 -d PATH_TO_CUBIAN.bz2
 ```
   1. Write to your device
 ```bash
-dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=1M && sync
+dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
 ```
 * Windows users
   1. Download **Image writer**.  
