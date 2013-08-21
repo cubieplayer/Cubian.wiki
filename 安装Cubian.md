@@ -19,6 +19,20 @@ bzip2 -d PATH_TO_CUBIAN.bz2
 ```bash
 dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
 ```
+* Mac系统
+  1. **解压缩** 镜像
+```bash
+bzip2 -d PATH_TO_CUBIAN.bz2
+```
+  1. unmount SD 卡
+```bash
+sudo diskutil unmountDisk /dev/diskN
+```
+**注：** 可通过 `diskutil list` 查看 disk 列表， 一般为 **disk1**
+  1. 写入镜像到SD卡
+```bash
+sudo dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
+```
 * Windows用户
   1. 下载 **镜像写入工具**.  
 [下载链接一](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [下载链接二](http://cubieplayer.github.io/Cubian/tools/)
