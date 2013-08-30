@@ -52,6 +52,12 @@ Part of [International Morse Code Table](http://freenet.msp.mn.us/people/calguir
 |9|- - - - O|
 |.|O - O - O -|
 
+It's less fun but if you are in a hurry or don't know your morse very well you should be able to spot the ip address with:
+
+```
+arp -a
+```
+
 ### SSH
 
 ***
