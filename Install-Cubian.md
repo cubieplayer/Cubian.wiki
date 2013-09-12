@@ -73,12 +73,9 @@ Install Cubian to NAND is pretty simple.
 sudo ~/nandinstall/install.sh
 ```
 
-If the nandinstall folder is not exists
+The latest release has removed the nandinstall folder. You needs to install the tool by yourself.
 ```
 apt-get install cubian-nandinstall
-```
-then
-```
 sudo cubian-nandinstall
 ```
 
