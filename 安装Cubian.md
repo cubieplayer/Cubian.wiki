@@ -4,16 +4,22 @@
 
 ***
 
-现在你可以从[Github.io](http://cubieplayer.github.io/Cubian/dist/)下载Cubian。
+现在你可以从[官网](http://cn.cubian.org/downloads/)下载Cubian。
 
 ### 安装到Micro-SD卡
 
 ***
 
 * Linux系统
-  1. **解压缩** 镜像
+  1. **解压缩** 镜像  
+如果镜像文件以`bz2`结尾
 ```bash
 bzip2 -d PATH_TO_CUBIAN.bz2
+```
+如果镜像文件以`7z`结尾
+```bash
+apt-get install p7zip-full
+7z -x PATH_TO_CUBIAN.7z
 ```
   1. 写入镜像到SD卡
 ```bash
@@ -55,6 +61,12 @@ rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 * 一旦登录成功，执行下面的命令即可  
 ```
 sudo ~/nandinstall/install.sh
+```
+
+最新发布的版本已经移除了nandinstall这个文件夹，因此你需要手动安装运行。
+```
+apt-get install cubian-nandinstall
+sudo cubian-nandinstall
 ```
 
 ### 屏幕截图
