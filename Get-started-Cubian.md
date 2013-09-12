@@ -67,7 +67,7 @@ The SSH Server port has changed to 36000 (default 22) to prevent somebody using 
 The default username is **cubie**, password is the same as username, once your logged in, you can do anything with `sudo`, and don't need to type the password again.
 
 ```
-ssh -p 36000 YOUR_CUBIEBOARD_IP
+ssh -p 36000 YOUR_CUBIEBOARD_IP -l cubie
 ```
 
 ### Enable root
