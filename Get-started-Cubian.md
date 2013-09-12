@@ -189,3 +189,12 @@ You can sync the datetime from internet [ntp server](http://www.pool.ntp.org/en/
 cubie@Cubian:~# sudo ntpdate-debian
 29 May 19:52:44 ntpdate[6746]: adjust time server 212.26.18.41 offset 0.008102 sec
 ```
+
+### Cubian update
+
+***
+It's a good idea to keep the kernel and drivers, firmwares to the latest version.
+```
+apt-get install cubian-update
+sudo cubian-update
+```
