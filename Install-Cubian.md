@@ -45,7 +45,8 @@ rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 ``` 
 diskutil list
 ```
-  1. determine device identifier ![diskutil list](http://img845.imageshack.us/img845/3102/tu7q.png)
+  1. determine device identifier  
+![diskutil list](http://img845.imageshack.us/img845/3102/tu7q.png)
   1. unmount the device
 ```
 diskutil unmountDisk /dev/disk2
