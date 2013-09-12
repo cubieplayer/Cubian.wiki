@@ -60,7 +60,7 @@ SSH服务端口改为36000（默认是22），用来防止一些人使用扫描�
 默认的用户名与密码是 **cubie**，登录成功后，你可以使用`sudo`做任何事情，不需要再次键入密码。
 
 ```
-ssh -p 36000 YOUR_CUBIEBOARD_IP
+ssh -p 36000 YOUR_CUBIEBOARD_IP -l cubie
 ```
 
 ### 启用Root帐号
