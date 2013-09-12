@@ -182,3 +182,12 @@ auto wlan0
 cubie@Cubian:~# sudo ntpdate-debian
 29 May 19:52:44 ntpdate[6746]: adjust time server 212.26.18.41 offset 0.008102 sec
 ```
+
+### Cubian update
+
+***
+保持内核，驱动，固件更新是个不错的注意。
+```
+apt-get install cubian-update
+sudo cubian-update
+```
