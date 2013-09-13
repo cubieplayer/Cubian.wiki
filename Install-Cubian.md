@@ -19,7 +19,7 @@ bzip2 -d PATH_TO_CUBIAN.bz2
 If it ends with `7z`
 ```bash
 apt-get install p7zip-full
-7z -x PATH_TO_CUBIAN.7z
+7z x PATH_TO_CUBIAN.7z
 ```
   1. Write to your device
 ```bash
