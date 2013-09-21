@@ -68,12 +68,12 @@ sudo dd if=/Users/YOUR-USERNAME/Downloads/Cubian-base-r1-arm-a20.img of=/dev/dis
 
 Install Cubian to NAND is pretty simple. 
 * First, you need to install it to Micro-SD card by the tutorial above, then boot and login to your Cubieboard. the default username and password is **cubie**
-* Once you logged in, execute the following command  
+* Once you logged in, if you have an earlier version, you will execute the following command  
 ```
 sudo ~/nandinstall/install.sh
 ```
 
-The latest release has removed the nandinstall folder. You needs to install the tool by yourself.
+However, if you have the latest release, the ~/nandinstall folder isn't there.  In that case, you need to install the tool by yourself and then run it, as follows:
 ```
 apt-get install cubian-nandinstall
 sudo cubian-nandinstall
