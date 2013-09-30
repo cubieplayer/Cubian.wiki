@@ -5,4 +5,4 @@
 
 ### Source code
 1. [Linux 3.4.43 (A10,cubieboard1)](https://github.com/mmplayer/linux-sunxi/tree/stage/sunxi-3.4-a10)
-1. [Linux 3.3.0 (A20,cubieboard2)](https://github.com/mmplayer/linux-sunxi/tree/stage/sunxi-3.3-a20)
+1. [Linux 3.4.43 (A20,cubieboard2)](https://github.com/mmplayer/linux-sunxi/commits/import/patwood/sunxi-3.4-a20)
