@@ -2,6 +2,7 @@
 1. [Install Cubian](https://github.com/cubieplayer/cubian/wiki/Install-Cubian)
 1. [Get started with Cubian](https://github.com/cubieplayer/Cubian/wiki/Get-started-with-Cubian)
 1. [Introduction of GPIO on cubieboard](https://github.com/cubieplayer/Cubian/wiki/GPIO-Introduction)
+1. [VGA output](https://github.com/cubieplayer/Cubian/wiki/VGA-output)
 
 ### Source code
 1. [Linux 3.4.43 (A10,cubieboard1)](https://github.com/mmplayer/linux-sunxi/tree/stage/sunxi-3.4-a10)
