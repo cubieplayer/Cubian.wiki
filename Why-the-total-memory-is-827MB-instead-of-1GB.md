@@ -41,7 +41,7 @@ VmallocUsed:       12200 kB
 VmallocChunk:     212928 kB
 ```
 
-# Solve the problem
+### Solve the problem
 
 Modify `uEnv.txt` (System on nand) or `boot.scr` (System on SD)
 
