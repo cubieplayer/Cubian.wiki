@@ -1,5 +1,5 @@
 ### Problem
-
+I can only see 846992KB total memory which should be  104857 KB as i expected.
 ```
 root@Cubian:/proc# cat meminfo
 MemTotal:         846992 kB
