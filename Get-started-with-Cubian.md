@@ -36,7 +36,7 @@ The map from blue LED lighting time to morse code
 | 0.5 sec | O |
 | 1 sec   | - |
 
-Part of [International Morse Code Table](http://freenet.msp.mn.us/people/calguire/morse.html)
+Part of [International Morse Code Table](http://www.radio-electronics.com/info/radio_history/morse/morse-code-characters-table-chart.php)
 
 |Symbol |Morse|
 |:----:| ----:|
