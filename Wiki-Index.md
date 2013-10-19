@@ -6,6 +6,7 @@
 
 ### FAQ
 1. [Why the total memory is 827MB instead of 1GB](https://github.com/cubieplayer/Cubian/wiki/Why-the-total-memory-is-827MB-instead-of-1GB)
+2. Recover nand after cubian-update and not booting anymore 
 
 ### Source code
 1. [Linux 3.4.43 (A10,cubieboard1)](https://github.com/mmplayer/linux-sunxi/tree/stage/sunxi-3.4-a10)
