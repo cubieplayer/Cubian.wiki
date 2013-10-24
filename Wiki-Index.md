@@ -9,6 +9,4 @@
 2. [Cubian does not boot anymore after cubian-update] (https://github.com/cubieplayer/Cubian/wiki/Cubian-does-not-boot-anymore-after-cubian-update)
 
 ### Source code
-1. [Linux 3.4.43 (A10,cubieboard1)](https://github.com/mmplayer/linux-sunxi/tree/stage/sunxi-3.4-a10)
-1. ~~[Linux 3.3.0 (A20,cubieboard2)](https://github.com/mmplayer/linux-sunxi/tree/stage/sunxi-3.3-a20)~~ NOT maintains anymore, Don't use it, just for Historical Reference
-1. [Linux 3.4.43 (A20,cubieboard2)](https://github.com/mmplayer/linux-sunxi/tree/import/patwood/sunxi-3.4-a20)
+1. [Linux 3.4.61](https://github.com/mmplayer/linux-sunxi/tree/dev/sunxi-3.4)
