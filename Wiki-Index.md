@@ -9,7 +9,10 @@
 2. [Cubian does not boot anymore after cubian-update] (https://github.com/cubieplayer/Cubian/wiki/Cubian-does-not-boot-anymore-after-cubian-update)
 
 ### Contribute
+    We need your help.Cubian is a small project. All contributions are welcomed.
 1. [Contribute patches](https://github.com/cubieplayer/Cubian/wiki/Contribute-rootfs-patches)
+1. [Contribute deb package](https://github.com/cubieplayer/Cubian/wiki/Contribute-deb-package)
+1. [Contribute our website](https://github.com/cubieplayer/Cubian/wiki/Contribute-to-website)
 
 ### Source code
 1. [Linux 3.4.61](https://github.com/mmplayer/linux-sunxi/tree/dev/sunxi-3.4)
