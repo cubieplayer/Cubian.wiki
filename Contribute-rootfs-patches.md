@@ -26,4 +26,4 @@ diff -up original after
 ```
 1. Any file without the `.patch` will be added to the rootfs.
 
-If your patches is accepted, it will be integrated on next release or upgradable via `cubian-update`
+If your patch is accepted, it will be integrated on next release or upgradable via `cubian-update`
