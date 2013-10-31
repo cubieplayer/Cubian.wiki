@@ -78,7 +78,6 @@ However, if you have the latest release, the ~/nandinstall folder isn't there.  
 apt-get install cubian-nandinstall
 sudo cubian-nandinstall
 ```
-
 ### Screenshots
 
 ***
@@ -92,3 +91,43 @@ sudo cubian-nandinstall
 
 ![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-df.jpg)
 ![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-free.jpg)
+
+### Additional
+
+***
+
+Expanding the size of your NAND partition to 4GB. 
+(This will NOT work, and will probably be bad if it does, while using an OS currently running from the NAND drive. Live"SD" works fine.)
+
+(Must be root! Or sudo)
+* Add GPG key
+```
+$ wget -O - http://packages.cubian.org/cubian.gpg.key 
+```
+```
+apt-key add -
+```
+* Edit /etc/apt/sources.list and add this line
+```
+deb http://packages.cubian.org/ wheezy main
+```
+```
+apt-get update
+```
+* Install cubian-resizefs
+```
+apt-get install cubian-resizefs
+```
+* Resizing the partition (Remember this must only be done from a live"SD")
+```
+$ cubian-resizefs /dev/nand
+```
+Example of how my NAND resize turned out
+```
+halfhead@Cubian:~$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+rootfs          3.8G  0.4G  3.4G  9% /
+/dev/root       3.8G  0.4G  3.4G  9% /
+```
+ 
+***
