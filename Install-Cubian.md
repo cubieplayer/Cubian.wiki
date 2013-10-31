@@ -97,7 +97,8 @@ sudo cubian-nandinstall
 ***
 
 Expanding the size of your NAND partition to 4GB. 
-(This will NOT work, and will probably be bad if it does, while using an OS currently running from the NAND drive. Live"SD" works fine.)
+* WARNING! THIS WILL DELETE ALL DATA!
+(Cannot run while an OS is currently running from the NAND drive. You must use Live"SD".)
 
 (Must be root! Or sudo)
 * Add GPG key
