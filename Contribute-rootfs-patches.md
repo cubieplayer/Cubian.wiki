@@ -22,7 +22,7 @@ Contains patches apply on both A10 and A20
 ### How it works
 1. Any file with a `.patch` suffix will be applied.**All the patches must be generated against the original debian file**.
 ```
-diff -up original after
+diff -u original after
 ```
 1. Any file without the `.patch` will be added to the rootfs.
 
