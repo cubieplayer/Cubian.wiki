@@ -121,8 +121,23 @@ apt-get install cubian-resizefs
 ```
 * Resizing the partition (Remember this must only be done from a live"SD")
 ```
-$ cubian-resizefs /dev/nand
+$ sudo su
 ```
+```
+$ cubian-resizefs /dev/nandd
+```
+If /dev/nandd doesn't resize the file system to max, go through all the nand partitions and try the command!
+Examples
+```
+$ cubian-resizefs /dev/nand
+$ cubian-resizefs /dev/nanda
+$ cubian-resizefs /dev/nandb
+$ cubian-resizefs /dev/nandc
+$ cubian-resizefs /dev/nandd
+$ cubian-resizefs /dev/nande
+```
+Alternatively if this fails, try logging in via LiveCD/SD and resizing while the NAND is not in use.
+
 Example of how my NAND resize turned out
 ```
 halfhead@Cubian:~$ df -h
