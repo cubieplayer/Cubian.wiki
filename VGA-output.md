@@ -157,7 +157,7 @@ shutdown –h now
 and then disconnect the powerplug for a few seconds and connect it back.
 Now you should see the booting cubian system on your VGA monitor.
 
-### Usefull links
+### Useful links
 *** 
 Fex Guide: [http://linux-sunxi.org/Fex_Guide#.5Bdisp_init.5D](http://linux-sunxi.org/Fex_Guide#.5Bdisp_init.5D)
 
