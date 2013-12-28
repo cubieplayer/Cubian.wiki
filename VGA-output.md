@@ -26,7 +26,7 @@ That means, the minimal schematic diagram can look like this:
 
 Much better schematic is on the next picture. The 5V can be found on conn. U15 – pin 1.
 
-![Better schematic](http://cubieplayer.github.io/static_files/images/cubieboard_vga_schematic.png)
+![Better schematic](http://3.bp.blogspot.com/-nSQM0a2C94w/UV7-J3Yjs2I/AAAAAAAAAHQ/SWU95bG0Hw0/s1600/vga_cubieboard.png)
 
 ### Sunxi-tools instalation
 *** 
