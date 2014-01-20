@@ -24,6 +24,6 @@ Contains patches apply on both A10 and A20
 ```
 diff -u original after
 ```
-1. Any file without the `.patch` will be added to the rootfs.
+1. Any file without the `.patch` will be added to the rootfs, it will overwrite the existing file.
 
 If your patch is accepted, it will be integrated on next release or upgradable via `cubian-update`
