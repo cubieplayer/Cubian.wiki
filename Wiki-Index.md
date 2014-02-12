@@ -15,4 +15,4 @@
 1. [Contribute our website](https://github.com/cubieplayer/Cubian/wiki/Contribute-to-website)
 
 ### Source code
-1. [Linux 3.4.61](https://github.com/mmplayer/linux-sunxi/tree/dev/sunxi-3.4)
+1. [Linux 3.4](https://github.com/mmplayer/linux-sunxi/tree/dev/sunxi-3.4)
