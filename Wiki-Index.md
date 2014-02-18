@@ -3,6 +3,7 @@
 1. [Get started with Cubian](https://github.com/cubieplayer/Cubian/wiki/Get-started-with-Cubian)
 1. [Introduction of GPIO on cubieboard](https://github.com/cubieplayer/Cubian/wiki/GPIO-Introduction)
 1. [VGA output](https://github.com/cubieplayer/Cubian/wiki/VGA-output)
+1. [Simple Media Player](./Simple-Video-Player)
 
 ### FAQ
 1. [Why the total memory is 827MB instead of 1GB](https://github.com/cubieplayer/Cubian/wiki/Why-the-total-memory-is-827MB-instead-of-1GB)
