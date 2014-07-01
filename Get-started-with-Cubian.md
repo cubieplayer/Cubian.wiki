@@ -91,94 +91,94 @@ For more details about network configuration, take a look at the official [Debia
 
 1. Wired  
 There is already a default configuration for you.  
-```text
-cubie@Cubian:~# sudo cat /etc/network/interfaces 
-auto eth0
-allow-hotplug eth0
-iface eth0 inet dhcp
-```
-Explanations:  
-`auto eth0` means auto config interface **eth0** on start up  
-`allow-hotplug eth0` and `iface eth0 inet dhcp` means when the Linux kernel detects the physical interface eth0, the allow-hotplug stanza causes ifup to bring up the interface and the iface stanza causes ifup to use DHCP to configure the interface.    
-**Note**:This configuration will bring up your RJ45 network interface on startup, and try to config it through dhcp service. **If you don't plugin network cable, it will block the startup for 1 minute waiting for DHCP timeout then continue to boot up**.  
-If you absolutely don't need the wired network,plase disable this feature by comment or delete `auto eth0` at `/etc/network/interfaces`, It will save a lot of time for you on system start up.
+
+        cubie@Cubian:~# sudo cat /etc/network/interfaces 
+        auto eth0
+        allow-hotplug eth0
+        iface eth0 inet dhcp
+
+    Explanations:  
+    `auto eth0` means auto config interface **eth0** on start up  
+    `allow-hotplug eth0` and `iface eth0 inet dhcp` means when the Linux kernel detects the physical interface eth0, the allow-hotplug stanza causes ifup to bring up the interface and the iface stanza causes ifup to use DHCP to configure the interface.    
+    **Note**:This configuration will bring up your RJ45 network interface on startup, and try to config it through dhcp service. **If you don't plugin network cable, it will block the startup for 1 minute waiting for DHCP timeout then continue to boot up**.  
+    If you absolutely don't need the wired network,plase disable this feature by comment or delete `auto eth0` at `/etc/network/interfaces`, It will save a lot of time for you on system start up.
 To comment it, just add a `#` before the line `auto eth0`，It will looks like `#auto eth0`  
 You can still bring up and config the wired interface manually, just do  
-```bash
-cubie@Cubian:~# ifup eth0
-```
-If you want to use static IP configuration, There is a sample below
-```text
-allow-hotplug eth0
-iface eth0 inet static
-    address 192.168.11.100
-    netmask 255.255.255.0
-    gateway 192.168.11.1
-    dns-domain example.com
-    dns-nameservers 192.168.11.1
-```
-It should be familiar with you.  
+
+        cubie@Cubian:~# ifup eth0
+
+    If you want to use static IP configuration, There is a sample below
+
+        allow-hotplug eth0
+        iface eth0 inet static
+            address 192.168.11.100
+            netmask 255.255.255.0
+            gateway 192.168.11.1
+            dns-domain example.com
+            dns-nameservers 192.168.11.1
+
+    It should be familiar with you.  
  
 1. Wireless  
     1. Open (No Password)  
-Modify the network configuration file  
-```textWireless
-cubie@Cubian:~# sudo cat>>/etc/network/interfaces<<EOF
->allow-hotplug wlan0
->iface wlan0 inet dhcp
->    wireless-essid mynetwork
->EOF
-```
-Then, connect to network by execute  
-```text
-cubie@Cubian:~# ifup wlan0
-```
-If you want to connect network on system start up, just add
-```
-auto wlan0
-```
+
+        Modify the network configuration file
+
+            cubie@Cubian:~# sudo cat>>/etc/network/interfaces<<EOF
+            >allow-hotplug wlan0
+            >iface wlan0 inet dhcp
+            >    wireless-essid mynetwork
+            >EOF
+
+        Then, connect to network by execute  
+
+            cubie@Cubian:~# ifup wlan0
+
+        If you want to connect network on system start up, just add
+
+            auto wlan0
+
     1. WEP  
-**Warning: WEP encryption has been proven insecure and can be cracked in a few minutes using free utilities that can be downloaded from the Internet.Never use it if your network is sensitive.**
+        **Warning: WEP encryption has been proven insecure and can be cracked in a few minutes using free utilities that can be downloaded from the Internet.Never use it if your network is sensitive.**
 Modify the network configuration file  
-```text
-cubie@Cubian:~# sudo cat>>/etc/network/interfaces<<EOF
->allow-hotplug wlan0
->iface wlan0 inet dhcp
->    wireless-essid mynetwork
->    wireless-key1 1234567890
->EOF
-```
-Then, connect to network by execute  
-```text
-cubie@Cubian:~# ifup wlan0
-```
-If you want to connect network on system start up, just add
-```
-auto wlan0
-```
+
+            cubie@Cubian:~# sudo cat>>/etc/network/interfaces<<EOF
+            >allow-hotplug wlan0
+            >iface wlan0 inet dhcp
+            >    wireless-essid mynetwork
+            >    wireless-key1 1234567890
+            >EOF
+
+        Then, connect to network by execute  
+
+            cubie@Cubian:~# ifup wlan0
+
+        If you want to connect network on system start up, just add
+
+            auto wlan0
+
     1. WPA/WPA2  
-First, you need to generate PSK (Pre Shared Key).
-```text
-cubie@Cubian:~# wpa_passphrase "mynetwork" "1234567890" | grep psk=[a-f,0-9]
-    psk=000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
-```
-Then, modify `/etc/network/interfaces` add network configuration
-```text
-cubie@Cubian:~# sudo cat>>/etc/network/interfaces<<EOF
->allow-hotplug wlan0
->iface wlan0 inet dhcp
->    wpa-ssid mynetwork
->    wpa-psk 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
->EOF
-```
-Then, connect to network by execute  
-```text
-cubie@Cubian:~# ifup wlan0
-```
-If you want to connect network on system start up, just add
-```
-auto wlan0
-```
+        First, you need to generate PSK (Pre Shared Key).
+
+            cubie@Cubian:~# wpa_passphrase "mynetwork" "1234567890" | grep psk=[a-f,0-9]
+                psk=000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+
+        Then, modify `/etc/network/interfaces` add network configuration
+
+            cubie@Cubian:~# sudo cat>>/etc/network/interfaces<<EOF
+            >allow-hotplug wlan0
+            >iface wlan0 inet dhcp
+            >    wpa-ssid mynetwork
+            >    wpa-psk 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+            >EOF
+
+        Then, connect to network by execute  
+
+            cubie@Cubian:~# ifup wlan0
+
+        If you want to connect network on system start up, just add
+
+            auto wlan0
 
 ### Config DateTime
 
