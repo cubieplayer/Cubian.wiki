@@ -78,6 +78,8 @@ However, if you have the latest release, the ~/nandinstall folder isn't there.  
 apt-get install cubian-nandinstall
 sudo cubian-nandinstall
 ```
+Note: If you get the error 'Method /usr/lib/apt/methods/ did not start correctly' try running apt-get update first. This happens because apt-get tries to install an old version of cubian-nandinstall from packages.cubian.org.
+
 ### Screenshots
 
 ***
