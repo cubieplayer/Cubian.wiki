@@ -103,6 +103,9 @@ Expanding the size of your NAND partition to 4GB.
 (Cannot run while an OS is currently running from the NAND drive. You must use Live"SD".)
 
 (Must be root! Or sudo)
+
+If you are running a recent version of cubie, you should skip to `apt-get update`.
+
 * Add GPG key
 ```
 $ wget -O - http://packages.cubian.org/cubian.gpg.key | apt-key add -
