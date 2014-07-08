@@ -105,10 +105,7 @@ Expanding the size of your NAND partition to 4GB.
 (Must be root! Or sudo)
 * Add GPG key
 ```
-$ wget -O - http://packages.cubian.org/cubian.gpg.key 
-```
-```
-apt-key add -
+$ wget -O - http://packages.cubian.org/cubian.gpg.key | apt-key add -
 ```
 * Edit /etc/apt/sources.list and add this line
 ```
