@@ -119,7 +119,8 @@ You can still bring up and config the wired interface manually, just do
 
     It should be familiar with you.  
  
-1. Wireless  
+1. Wireless
+    1. Check that there is wlan0 interface in iwconfig's output. If there isn't, modprobe the necessary module (e.g. "modprobe bcmdhd" for cubietruck).
     1. Open (No Password)  
 
         Modify the network configuration file
