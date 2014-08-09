@@ -63,10 +63,12 @@ rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 sudo ~/nandinstall/install.sh
 ```
 
-最新发布的版本已经移除了nandinstall这个文件夹，因此你需要手动安装运行。
+最新发布R5的版本已经移除了nandinstall这个文件夹，因此你需要手动安装运行。安装前要先清除缓存，并更新。否则会安装失败。
 ```
-apt-get install cubian-nandinstall
-sudo cubian-nandinstall
+$ sudo rm -rf /var/lib/apt/lists/*
+$ sudo apt-get update
+$ sudo apt-get install cubian-nandinstall
+$ sudo cubian-nandinstall
 ```
 
 ### 屏幕截图
