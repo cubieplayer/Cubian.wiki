@@ -7,59 +7,59 @@ Currently you can download Cubian at <http://cubian.org/downloads/>.
 ## Install to Micro-SD card
 
 1. Linux
-  1. **Unzip** the img
-    If the img filename end with `bz2`
+    1. **Unzip** the img
+        If the img filename end with `bz2`
 
-        bzip2 -d PATH_TO_CUBIAN.bz2
+            bzip2 -d PATH_TO_CUBIAN.bz2
 
-    If it ends with `7z`
+        If it ends with `7z`
 
-        apt-get install p7zip-full
-        7z x PATH_TO_CUBIAN.7z
+            apt-get install p7zip-full
+            7z x PATH_TO_CUBIAN.7z
 
-  1. Write to your device
+    1. Write to your device
     
-        dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
+            dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
 
 1. Windows users
-  1. Download **Image writer**.
-    [Link1](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [Link2](http://cubieplayer.github.io/Cubian/tools/)
+    1. Download **Image writer**.
+        [Link1](https://github.com/downloads/openSUSE/kiwi/ImageWriter.exe) [Link2](http://cubieplayer.github.io/Cubian/tools/)
 
-  1. **Unzip** the img
-    Please use [7-zip](http://www.7-zip.org/) to unzip the IMG file
+    1. **Unzip** the img
+        Please use [7-zip](http://www.7-zip.org/) to unzip the IMG file
 
-  1. **Rename** the img
-    Our **Image writer** only recognize file with a **raw** extension, so rename the image file.Press `windows` and `R`,run `cmd.exe` and then execute the DOS command
+    1. **Rename** the img
+        Our **Image writer** only recognize file with a **raw** extension, so rename the image file.Press `windows` and `R`,run `cmd.exe` and then execute the DOS command
 
-        rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
+            rename PATH_TO_CUBIAN PATH_TO_CUBIAN.raw
 
-  1. Write the Img to your device
-    ![Image Writer Screenshot](https://raw.github.com/cubieplayer/static_files/gh-pages/images/imagewriter.jpg)
+    1. Write the Img to your device
+        ![Image Writer Screenshot](https://raw.github.com/cubieplayer/static_files/gh-pages/images/imagewriter.jpg)
 
 1. Mac OS X users
-  1. insert SD card to your mac and wait for system to detect it. Do not eject.
-  1. run
+    1. insert SD card to your mac and wait for system to detect it. Do not eject.
+    1. run
  
-        diskutil list
+            diskutil list
 
-  1. determine device identifier
-    ![diskutil list](http://img845.imageshack.us/img845/3102/tu7q.png)
+    1. determine device identifier
+        ![diskutil list](http://img845.imageshack.us/img845/3102/tu7q.png)
 
-  1. unmount the device
+    1. unmount the device
 
-       diskutil unmountDisk /dev/disk2
+            diskutil unmountDisk /dev/disk2
 
-  1. copy image file to SD card, this process can take long so please **be patient**. 
+    1. copy image file to SD card, this process can take long so please **be patient**. 
 
-        sudo dd if=/Users/YOUR-USERNAME/Downloads/Cubian-base-r1-arm-a20.img of=/dev/disk2 bs=1m
+            sudo dd if=/Users/YOUR-USERNAME/Downloads/Cubian-base-r1-arm-a20.img of=/dev/disk2 bs=1m
 
-  1. If successful, terminal will return to standard prompt and display a success message:
+    1. If successful, terminal will return to standard prompt and display a success message:
 
-        1024+0 records in
-        1024+0 records out
-        1073741824 bytes transferred in 656.027953 secs (1636732 bytes/sec)
+            1024+0 records in
+            1024+0 records out
+            1073741824 bytes transferred in 656.027953 secs (1636732 bytes/sec)
 
-# Install to NAND
+## Install to NAND
 
 Install Cubian to NAND is pretty easy.
 
