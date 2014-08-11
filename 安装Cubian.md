@@ -64,17 +64,17 @@
 
 安装Cubian到NAND是一件相当简单的事情
 
-* 首先，你需要按照上面的教程安装系统到SD卡中，然后重启并登录到你的Cubieboard。默认的用户名和密码均为 **cubie**。
-* 一旦登录成功，执行下面的命令即可
+1. 首先，你需要按照上面的教程安装系统到SD卡中，然后重启并登录到你的Cubieboard。默认的用户名和密码均为 **cubie**。
+2. 一旦登录成功，执行下面的命令即可
 
-    sudo ~/nandinstall/install.sh
+        sudo ~/nandinstall/install.sh
 
 最新发布R5的版本已经移除了nandinstall这个文件夹，因此你需要手动安装运行。安装前要先清除缓存，并更新。否则会安装失败。
 
-    $ sudo rm -rf /var/lib/apt/lists/*
-    $ sudo apt-get update
-    $ sudo apt-get install cubian-nandinstall
-    $ sudo cubian-nandinstall
+        $ sudo rm -rf /var/lib/apt/lists/*
+        $ sudo apt-get update
+        $ sudo apt-get install cubian-nandinstall
+        $ sudo cubian-nandinstall
 
 # 屏幕截图
 
