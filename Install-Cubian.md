@@ -66,12 +66,12 @@ Install Cubian to NAND is pretty easy.
 * First, you need to install it to Micro-SD card by the tutorial above, then boot and login to your Cubieboard. the default username and password is **cubie**
 * Once you logged in, if you have an earlier version, you will execute the following command  
 
-    sudo ~/nandinstall/install.sh
+        sudo ~/nandinstall/install.sh
 
 However, if you have the latest release, the ~/nandinstall folder isn't there.  In that case, you need to install the tool by yourself and then run it, as follows:
 
-    apt-get install cubian-nandinstall
-    sudo cubian-nandinstall
+        apt-get install cubian-nandinstall
+        sudo cubian-nandinstall
 
 Note: If you get the error 'Method /usr/lib/apt/methods/ did not start correctly' try running apt-get update first. This happens because apt-get tries to install an old version of cubian-nandinstall from packages.cubian.org.
 
@@ -87,9 +87,7 @@ Note: If you get the error 'Method /usr/lib/apt/methods/ did not start correctly
 ![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-df.jpg)
 ![Cubian Mirco-SD](https://raw.github.com/cubieplayer/static_files/gh-pages/images/nand-free.jpg)
 
-### Additional
-
-***
+## Additional
 
 Expanding the size of your NAND partition to 4GB. 
 * WARNING! THIS WILL DELETE ALL DATA!
@@ -140,5 +138,3 @@ Filesystem      Size  Used Avail Use% Mounted on
 rootfs          3.8G  0.4G  3.4G  9% /
 /dev/root       3.8G  0.4G  3.4G  9% /
 ```
- 
-***
