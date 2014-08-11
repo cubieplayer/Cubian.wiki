@@ -18,7 +18,6 @@ Currently you can download Cubian at <http://cubian.org/downloads/>.
         7z x PATH_TO_CUBIAN.7z
 
   1. Write to your device
-    If it ends
 
         dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
 
