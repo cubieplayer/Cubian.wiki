@@ -20,7 +20,7 @@
 
     1. 写入镜像到SD卡
 
-        dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
+            dd if=PATH_TO_CUBIAN of=/dev/YOUR_DEVICE bs=4096; sync
 
 1. Mac系统
     1. **解压缩** 镜像
