@@ -52,7 +52,7 @@ Currently you can download Cubian at <http://cubian.org/downloads/>.
 
             diskutil unmountDisk /dev/disk2
 
-    1. copy image file to SD card, this process can take long so please **be patient**. 
+    1. copy image file to SD card, this process can take a while so please **be patient**. 
 
             sudo dd if=/Users/YOUR-USERNAME/Downloads/Cubian-base-r1-arm-a20.img of=/dev/disk2 bs=1m
 
@@ -64,9 +64,9 @@ Currently you can download Cubian at <http://cubian.org/downloads/>.
 
 ## Install to NAND
 
-Install Cubian to NAND is pretty easy.
+Installing Cubian to NAND is pretty easy.
 
-* First, you need to install it to Micro-SD card by the tutorial above, then boot and login to your Cubieboard. the default username and password is **cubie**
+* First, you need to install it to your Micro-SD card using the tutorial above, then boot and login to your Cubieboard. the default username and password is **cubie**
 * Once you logged in, if you have an earlier version, you will execute the following command  
 
         sudo ~/nandinstall/install.sh
