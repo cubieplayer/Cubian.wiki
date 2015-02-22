@@ -196,6 +196,6 @@ cubie@Cubian:~# sudo ntpdate-debian
 ***
 It's a good idea to keep the kernel and drivers, firmwares to the latest version.
 ```
-apt-get install cubian-update
+sudo apt-get install cubian-update
 sudo cubian-update
 ```
