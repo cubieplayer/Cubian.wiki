@@ -52,7 +52,7 @@ This is where tar needs userid and groupid to be identical on sd-card boot image
 
 11. Reboot
 ```bash
-sudo shtudown -h now
+sudo shutdown -h now
 ```
 
 12. remove sd-card
