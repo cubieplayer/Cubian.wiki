@@ -121,6 +121,8 @@ You can still bring up and config the wired interface manually, just do
  
 1. Wireless
     1. Check that there is wlan0 interface in iwconfig's output. If there isn't, modprobe the necessary module (e.g. "modprobe bcmdhd" for cubietruck).
+    1. Scanning for AP. below is a script adopted from [this article](https://help.ubuntu.com/community/WifiDocs/WiFiHowTo)
+            asdf
     1. Open (No Password)  
 
         Modify the network configuration file
