@@ -129,6 +129,7 @@ You can still bring up and config the wired interface manually, just do
             >allow-hotplug wlan0
             >iface wlan0 inet dhcp
             >    wireless-essid mynetwork
+            >    wireless-mode managed
             >EOF
 
         Then, connect to network by execute  
