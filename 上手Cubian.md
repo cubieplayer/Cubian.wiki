@@ -119,6 +119,7 @@ passwd: password updated successfully
             >allow-hotplug wlan0
             >iface wlan0 inet dhcp
             >    wireless-essid mynetwork
+            >    wireless-mode managed
             >EOF
 
         然后，使用以下指令连接到网络   
