@@ -112,7 +112,7 @@ passwd: password updated successfully
     你应该对此非常熟悉了。
 
 1. 无线网络
-    1. 扫描无线热点列表。下面是一个修改过的脚本[来源](https://help.ubuntu.com/community/WifiDocs/WiFiHowTo)
+    1. 扫描无线热点列表。下面是一个修改过的脚本[查看来源](https://help.ubuntu.com/community/WifiDocs/WiFiHowTo)
         ```bash
         IFACE=$1
         
