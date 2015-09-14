@@ -112,6 +112,63 @@ passwd: password updated successfully
     你应该对此非常熟悉了。
 
 1. 无线网络
+
+        ```bash
+        IFACE=$1
+        
+        ip link set $IFACE up
+        
+        SCAN=$( 
+        iwlist $IFACE scan 2>&1 | grep -v "^$IFACE" | grep -v "^$" | 
+            sed -e "s/^ *//" 
+                -e "s/^Cell [0-9]+ - /#/" 
+                -e "s/^#Address: /#AP=/" 
+                -e "s/^Quality:([0-9]+)/.*$/QUALITY=1/" 
+                -e "s/^.*Channel ([0-9]+).*$/CHANNEL=1/" 
+                -e "s/^ESSID:/ESSID=/" 
+                -e "s/^Mode:/MODE=/" 
+                -e "s/^Encryption key:/ENC=/" 
+                -e "s/^[^#].*:.*//" | 
+            tr "n#" "|n" 
+        )
+        
+        for i in $SCAN ; do
+            AP=""; QUALITY=""; CHANNEL=""; ESSID=""; MODE=""; ENC=""
+            isGarbageLine=true
+            for j in $(echo $i | sed -e "s/|/ /g" ) ; do
+                case $j in
+                    AP=*)
+                        AP=${j#AP=}
+            		isGarbageLine=false
+                        ;;
+                    QUALITY=*)
+                        QUALITY=${j#QUALITY=}
+            		isGarbageLine=false
+                        ;;
+                    CHANNEL=*)
+                        CHANNEL=${j#CHANNEL=}
+            		isGarbageLine=false
+                        ;;
+                    ESSID=*)
+                        ESSID=${j#ESSID=}
+            		isGarbageLine=false
+                        ;;
+                    MODE=*)
+                        MODE=${j#MODE=}
+            		isGarbageLine=false
+                        ;;
+                    ENC=*)
+                        ENC=${j#ENC=}
+            		isGarbageLine=false
+                        ;;
+                esac
+            done
+            if [ $isGarbageLine = false ];then
+                echo "$AP $QUALITY $CHANNEL $ESSID $MODE $ENC"
+            fi
+        done
+        ```
+
     1. 开放的（没有密码要求）  
         修改网络配置文件  
 
