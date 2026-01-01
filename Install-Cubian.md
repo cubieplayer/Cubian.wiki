@@ -2,7 +2,7 @@ In this tutorial you will learn how to install Cubian to your Cubieboard on both
 
 ## Download
 
-Currently you can download Cubian at <http://cubian.org/downloads/>.
+Currently you can download Cubian at <http://cubian.net/downloads/>.
 
 ## Install to Micro-SD card
 
